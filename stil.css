@@ -633,31 +633,32 @@ main.wrap { padding-top: 1.75rem; }
 [data-theme="light"] .menu-bar { background: var(--light-header); color: var(--site-text); }
 [data-theme="light"] .theme-toggle { color: var(--brand-blue); border-color: #A8A5C7; }
 [data-theme="light"] .theme-toggle:hover { background: var(--light-panel); }
-[data-theme="light"] .hero .label,
 [data-theme="light"] .inner-page .intro .label,
 [data-theme="light"] .hero-text,
 [data-theme="light"] .inner-page .intro p:last-of-type,
 [data-theme="light"] .faq-heading p { color: var(--brand-blue); }
+[data-theme="light"] .hero .label,
 [data-theme="light"] .hero h1 em,
 [data-theme="light"] .about-page .intro h1 em {
   color: var(--light-heading-accent);
 }
 [data-theme="light"] .home-shortcuts a { color: var(--brand-blue); background: var(--light-panel); }
-[data-theme="light"] .home-shortcuts a:first-child { background: #FFF2A8; }
-[data-theme="light"] .home-shortcuts a:hover { background: var(--brand-yellow); }
+[data-theme="light"] .home-shortcuts a:first-child,
+[data-theme="light"] .home-shortcuts a:hover { background: var(--light-heading-accent); color: #FFF; }
+[data-theme="light"] .home-shortcuts a:first-child:not(:hover) { background: color-mix(in srgb, var(--light-heading-accent) 90%, transparent); }
 [data-theme="light"] .inner-page .panel,
 [data-theme="light"] .inner-page details { background: var(--light-panel); color: var(--site-text); border-color: #BCDDEB; }
 [data-theme="light"] .inner-page .address-panel { background: #FFFEF6; border-color: #F5EFCC; }
 .about-story,
 .about-doctor,
 .faq-card,
-.contact-page .intro + .panel { background: var(--text-box-background); }
+.contact-page .intro + .panel { background: var(--text-box-background); border: 0; }
 [data-theme="light"] .inner-page .button.outline { color: var(--brand-blue); border-color: var(--brand-blue); }
 [data-theme="light"] .about-portrait { background: #D8EEFF; }
 [data-theme="light"] .review-initial { background: var(--light-panel); color: var(--brand-blue); }
 [data-theme="light"] .footer-social a { background: rgb(38 37 105 / .08); }
 [data-theme="light"] .footer-social a:hover { background: rgb(38 37 105 / .16); }
-[data-theme="light"] .footer-social svg { color: var(--brand-blue); }
+[data-theme="light"] .footer-social svg { color: var(--light-heading-accent); }
 @supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
   [data-theme="light"] .menu-bar[data-scrolled] {
     background: color-mix(in srgb, var(--light-header) 88%, transparent);
