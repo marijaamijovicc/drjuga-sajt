@@ -8,6 +8,7 @@
   --line: #DEDEEF;
   --site-surface: var(--brand-blue);
   --site-text: var(--page-background);
+  --text-box-background: var(--page-background);
   color: var(--brand-blue);
   background: var(--page-background);
   font: 400 100%/1.55 "Inter", Arial, sans-serif;
@@ -56,7 +57,7 @@ h1, h2 { letter-spacing: -.037em; line-height: 1.04; }
 .bio img { background: var(--lavender);  width: 100%; height: auto; }
 .location { display: grid; grid-template-columns: 1fr auto; gap: 1.3rem 2rem; align-items: center; }
 .location { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
-.location address { margin-bottom: 1rem; font-style: normal; }
+.address-panel address { margin-bottom: 1rem; font-style: normal; }
 .location iframe { width: 100%; height: 350px; border: 0;  background: var(--page-background); }
 details { padding: .9rem 1.15rem; border: 1px solid var(--line); }
 details + details { margin-top: .65rem; }
@@ -334,7 +335,6 @@ main.wrap { padding-top: 1.75rem; }
 .about-story, .about-doctor {
   border-radius: 1rem;
   color: var(--brand-blue);
-  background: var(--page-background);
   margin-block: 1rem;
 }
 .about-story { padding: clamp(1.25rem, 5vw, 4rem); }
@@ -438,7 +438,6 @@ main.wrap { padding-top: 1.75rem; }
   padding: clamp(1rem, 2.5vw, 1.65rem);
   border-radius: 1.2rem;
   color: var(--brand-blue);
-  background: var(--page-background);
 }
 .faq-card::before {
   content: counter(question);
@@ -476,7 +475,7 @@ main.wrap { padding-top: 1.75rem; }
 .faq-frame .piece:nth-child(11) { --piece-x: 21%; --piece-y: 97%; --piece-angle: -16deg; }
 .faq-frame .piece:nth-child(12) { --piece-x: 76%; --piece-y: 97%; --piece-angle: 11deg; }
 
-.contact-page .intro + .panel { background: var(--lavender); color: var(--brand-blue); }
+.contact-page .intro + .panel { color: var(--brand-blue); }
 .contact-page .intro + .panel .button.outline {
   color: var(--brand-blue);
   border-color: var(--brand-blue);
@@ -628,6 +627,7 @@ main.wrap { padding-top: 1.75rem; }
   --site-text: var(--brand-blue);
   --light-header: var(--site-surface);
   --light-panel: #E3F5FF;
+  --text-box-background: var(--light-panel);
   --light-heading-accent: #009B97;
 }
 [data-theme="light"] .menu-bar { background: var(--light-header); color: var(--site-text); }
@@ -647,6 +647,11 @@ main.wrap { padding-top: 1.75rem; }
 [data-theme="light"] .home-shortcuts a:hover { background: var(--brand-yellow); }
 [data-theme="light"] .inner-page .panel,
 [data-theme="light"] .inner-page details { background: var(--light-panel); color: var(--site-text); border-color: #BCDDEB; }
+[data-theme="light"] .inner-page .address-panel { background: #FFFEF6; border-color: #F5EFCC; }
+.about-story,
+.about-doctor,
+.faq-card,
+.contact-page .intro + .panel { background: var(--text-box-background); }
 [data-theme="light"] .inner-page .button.outline { color: var(--brand-blue); border-color: var(--brand-blue); }
 [data-theme="light"] .about-portrait { background: #D8EEFF; }
 [data-theme="light"] .review-initial { background: var(--light-panel); color: var(--brand-blue); }
